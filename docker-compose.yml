@@ -1,0 +1,9 @@
+services:
+  links-live:
+    image: nginx:alpine
+    container_name: links-live
+    restart: unless-stopped
+    ports:
+      - "8480:80"
+    volumes:
+      - ./index.html:/usr/share/nginx/html/index.html:ro

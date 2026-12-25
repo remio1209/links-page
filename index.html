@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Joshua Weaver</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="30 years in the automotive industry. I specialize in diagnostics in North Mississippi.">
+  <meta name="author" content="Joshua Weaver">
+
+  <meta property="og:title" content="Joshua Weaver">
+  <meta property="og:description" content="30 years in the automotive industry. I specialize in diagnostics in North Mississippi.">
+  <meta property="og:url" content="https://links.joshuaweaver.net/">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://github.com/remio1209.png?size=400">
+  <meta name="twitter:card" content="summary">
+  <!-- The live page embeds the JW monogram icon inline; this copy points to the GitHub avatar instead. -->
+  <link rel="icon" type="image/png" href="https://github.com/remio1209.png?size=64">
+  <link rel="apple-touch-icon" href="https://github.com/remio1209.png?size=180">
+
+  <style>
+    /* Colors pulled from my X banner, plus purple for hover */
+    :root {
+      --bg: #230508;        /* dark maroon background */
+      --card: #160304;      /* button background */
+      --line: #401217;      /* thin borders */
+      --text: #ececec;      /* main text */
+      --muted: #d8c9b8;     /* smaller text */
+      --red: #c8322b;       /* heartbeat-line red */
+      --gold: #c9a227;      /* gold line */
+      --purple: #7b4fc9;    /* used on hover only */
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.5;
+      padding: 48px 20px 32px;
+      min-height: 100vh;
+    }
+
+    /* Gold frame around the screen edges */
+    body::after { content: ""; position: fixed; inset: 0; border: 6px solid var(--gold); pointer-events: none; }
+
+    .wrap { max-width: 420px; margin: 0 auto; text-align: center; }
+
+    .avatar {
+      width: 128px; height: 128px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid var(--gold);
+    }
+
+    h1 {
+      font-size: 1.9rem;
+      margin-top: 16px;
+      letter-spacing: 0.5px;
+    }
+
+    .rule { width: 90px; margin: 12px auto 14px; }
+    .rule span { display: block; height: 3px; }
+    .rule .r { background: var(--gold); }
+    .rule .g { background: #ececec; margin-top: 3px; }
+
+    .tagline {
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--muted);
+      font-size: 1rem;
+      margin-bottom: 28px;
+    }
+
+    .button {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      width: 100%;
+      padding: 14px 18px;
+      margin-bottom: 12px;
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--line);
+      border-left: 4px solid var(--gold);
+      border-radius: 6px;
+      text-decoration: none;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 1rem;
+      font-weight: bold;
+      text-align: left;
+    }
+    .button:hover, .button:focus {
+      border-left-color: var(--purple);
+      outline: none;
+    }
+    .button svg { width: 22px; height: 22px; }
+
+    footer {
+      margin-top: 32px;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <img class="avatar" src="https://github.com/remio1209.png?size=400" alt="Joshua Weaver">
+
+    <h1>Joshua Weaver</h1>
+    <div class="rule"><span class="r"></span><span class="g"></span></div>
+    <p class="tagline">30 years in the automotive industry. I specialize in diagnostics in North Mississippi.</p>
+    <a class="button" href="tel:+19013520293">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#ececec" stroke-width="2" stroke-linejoin="round"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 005 5L15 12l5 2v4a2 2 0 01-2 2A16 16 0 013 5a2 2 0 012-2z"/></svg>Call or Text
+    </a>
+    <a class="button" href="mailto:info@joshuaweaver.net">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#ececec" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Get in Touch
+    </a>
+    <a class="button" href="https://www.linkedin.com/in/joshua-weaver-2ab6208b" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="#ececec"><path d="M4 3a2 2 0 110 4 2 2 0 010-4zM3 9h3v12H3zM9 9h3v1.7c.5-.9 1.7-1.9 3.5-1.9 3.2 0 3.5 2.1 3.5 4.8V21h-3v-6.6c0-1.6 0-3.2-2-3.2s-2 1.5-2 3.1V21H9z"/></svg>LinkedIn
+    </a>
+    <a class="button" href="https://x.com/GreaseTheTech" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="#ececec"><path d="M17.8 3h3.1l-6.8 7.8L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L2 3h6.4l4.4 5.8zM16.7 19.2h1.7L7.4 4.7H5.6z"/></svg>Follow on X
+    </a>
+    <a class="button" href="https://github.com/remio1209" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="#ececec"><path d="M12 2a10 10 0 00-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 2.9.8.1-.7.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 015 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0012 2z"/></svg>GitHub
+    </a>
+
+    <footer>
+      Marine Corps veteran
+    </footer>
+  </div>
+</body>
+</html>
